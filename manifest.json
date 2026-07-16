@@ -1,0 +1,17 @@
+{
+    "name": "Para el amor de mi vida ❤️",
+    "short_name": "Mi Amor",
+    "description": "Una pagina hecha con mucho amor",
+    "start_url": "index.html",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#ff6f91",
+    "theme_color": "#ff6f91",
+    "icons": [
+        {
+            "src": "assets/icono.jpg",
+            "sizes": "512x512",
+            "type": "image/jpeg"
+        }
+    ]
+}
